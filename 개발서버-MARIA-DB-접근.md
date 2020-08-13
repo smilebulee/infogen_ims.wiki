@@ -8,6 +8,9 @@ PW: 1234
 DATABASES: IFG_IMS
 
 
+https://www.heidisql.com/ -- 무료 db 툴
+
+
 
 
 
