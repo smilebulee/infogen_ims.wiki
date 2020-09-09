@@ -2,7 +2,7 @@
 > html -> urls.py -> views.py -> app.py
 
 
-**프로젝트 소스 내 참고파일**
+**<br>프로젝트 소스 내 참고파일**
 > html
 1. infogen_ims/ifg_front/templates/dili/diliScheduleMgmt.html
 
@@ -12,7 +12,7 @@
 3. infogen_ims/api_containers/dili/api/app.py
 
 
-**예시**
+**<br><br>예시**
 > 1. html 파일 내 $.ajaxCall(param, option)을 통해 서버 호출을 시도한다.
 
             var param = {
