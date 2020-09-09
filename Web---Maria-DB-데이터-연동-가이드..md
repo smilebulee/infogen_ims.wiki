@@ -13,7 +13,7 @@
 
 
 **<br><br>예시**
-> 1. html 파일 내 $.ajaxCall(param, option)을 통해 서버 호출을 시도한다.
+> **1. html 파일 내 $.ajaxCall(param, option)을 통해 서버 호출을 시도한다.**
 
             var param = {
                 "email" : 'test'
@@ -30,7 +30,8 @@
                  }
             });
 
-> 2. ajax호출시 option에 셋팅된 url을 기준으로, urls.py 파일에 정의된 패턴과 비교하여 views.py를 호출한다.
+　
+> **2. ajax호출시 option에 셋팅된 url을 기준으로, urls.py 파일에 정의된 패턴과 비교하여 views.py를 호출한다.**
 
     urlpatterns = [
         url(r'^$', views.Dili_api_index.as_view(), name='dili_api'),
@@ -38,9 +39,8 @@
         #mariadb 연결 샘플
         url(r'^getWrkTimeInfoByEml/', views.getWrkTimeInfoByEml, name='getWrkTimeInfoByEml')
     ]
-
-
-> 3. views.py 파일 내 request 객체를 통해 app.py를 호출한다.
+　
+> **3. views.py 파일 내 request 객체를 통해 app.py를 호출한다.**
 
     def getWrkTimeInfoByEml(request):
         param = json.loads(request.GET['param'])                //1. 에서 param값에 Setting한 값.
@@ -57,8 +57,8 @@
         logger.info(json.loads(r.text))
         return JsonResponse(r.json(), safe=False)                                    // 결과값을 JSON형태로 views.py로 리턴.
 
-
-> 4. app.py 에 정의된 코드에 따라 MariaDB연동 수행.
+　
+> **4. app.py 에 정의된 코드에 따라 MariaDB연동 수행.**
 
     // 3.의 requests.get(url,param) url 패턴에 일치하는 코드실행. app.py에 정의된 wrkTimeInfoByEml Class를 호출한다.
     api.add_resource(wrkTimeInfoByEml,'/wrkTimeInfoByEml')
