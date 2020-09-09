@@ -112,7 +112,7 @@ Maria DB 연동시 테이블 컬럼타입이 Date타입이고, 해당 일이 실
     import ast
 <br>
 
-> app.py 소스 내 다음 소스 추가. 2
+> views.py 소스 내 다음 소스 추가. 2
 
         // 실제 views.py에서 retrun 시켜주는 구문 변경
         기존   : return JsonResponse(r.json(), safe=False)
